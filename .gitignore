@@ -43,3 +43,9 @@ yarn-error.log*
 next-env.d.ts
 
 /src/generated/prisma
+
+# local AI-agent/session artifacts
+.claude/
+.mcp.json
+session-log.txt
+session-logs/
