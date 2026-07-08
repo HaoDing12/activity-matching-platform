@@ -137,15 +137,11 @@ npx tsx prisma/seed-approve-test.ts   # Create test scenarios for approve/declin
 
 Test accounts (password: `password123`): alex@test.com, jordan@test.com, sam@test.com, taylor@test.com, morgan@test.com, riley@test.com, casey@test.com
 
-## Claude Code Setup
+## Project Context
 
-This project uses Claude Code extensively. The `.claude/` directory contains:
+This repository is kept as a full-stack reference project rather than a primary resume project. Local agent/session artifacts have been removed from the public repo; project planning notes and sprint docs remain under `docs/`.
 
-- **CLAUDE.md** — Project conventions, architecture, testing strategy, security guidelines
-- **Skills** — `/fix-issue` (v2), `/create-pr` for standardized workflows
-- **Hooks** — PreToolUse (block protected files), PostToolUse (auto-lint), Stop (quality gate)
-- **Agents** — tdd-runner, code-reviewer, pr-validator, security-reviewer
-- **MCP** — GitHub MCP server for issue/PR management
+See [docs/contribution-scope.md](docs/contribution-scope.md) for what is safe to discuss in interviews and what should be credited as team/fork context.
 
 ## Team
 
